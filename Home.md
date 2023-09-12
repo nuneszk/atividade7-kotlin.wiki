@@ -24,13 +24,11 @@ fun main() {
     resultado = numero1 + numero2
     println(resultado)
 
+
        nome = "Wendell"
        println(nome)
        val nome2: String = "Wendell"
-
-
-
-println("A soma do n1 + n2 é: $resultado")
+         println("A soma do n1 + n2 é: $resultado")
 }
 
 link: https://replit.com/@wendellnunes/atividade-7#main.kt
