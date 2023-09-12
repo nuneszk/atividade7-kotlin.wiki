@@ -3,11 +3,12 @@
 
 fun main() {
 
-println("Olá mundo") // Comentário
-var nome: String
-nome = "Marcão"
-println(nome)
-// Solicitar ao usuário que insira o valor de numero1
+    println("Olá mundo") // Comentário
+        var nome: String
+        nome = "Wendell"
+        println(nome)
+        // Solicitar ao usuário que insira o valor de numero1
+
 
 print("Digite o valor de numero1: ")
 aqui deixamos que o numero para soma seja mudado var numero1 = readLine()?.toIntOrNull() ?: 0 println(numero1)
